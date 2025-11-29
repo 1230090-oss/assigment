@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+
+    <string-array name="flights_list">
+
+
+        <item>Palestine → Jordan | 08:00 | $120</item>
+        <item>Palestine → Egypt | 10:30 | $150</item>
+        <item>Palestine → USA | 18:00 | $650</item>
+
+
+        <item>Jordan → Palestine | 12:00 | $110</item>
+        <item>Jordan → Egypt | 15:15 | $140</item>
+        <item>Jordan → UK | 09:45 | $350</item>
+
+
+        <item>Egypt → Palestine | 13:00 | $145</item>
+        <item>Egypt → Jordan | 16:00 | $135</item>
+        <item>Egypt → Kuwait | 21:30 | $200</item>
+        <item>Egypt → USA | 22:45 | $270</item>
+
+
+        <item>USA → UK | 06:00 | $480</item>
+        <item>USA → Jordan | 23:45 | $700</item>
+        <item>USA → Kuwait | 17:20 | $560</item>
+
+
+        <item>UK → USA | 14:15 | $520</item>
+        <item>UK → Palestine | 19:20 | $680</item>
+
+
+        <item>Kuwait → Egypt | 11:00 | $210</item>
+        <item>Kuwait → Jordan | 07:55 | $190</item>
+        <item>Kuwait → USA | 14:00 | $110  </item>
+
+    </string-array>
+
+</resources>
